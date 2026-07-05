@@ -1,0 +1,504 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero{
+    position:relative;
+    height:100vh;
+    background-image:url("images/background.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    position:relative;
+    z-index:10;
+    width:100%;
+    height:90px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 150px;
+}
+
+/* Logo */
+
+.nav_logo{
+    width:180px;
+    height:80px;
+}
+
+.logo{
+    width:100%;
+    height:100%;
+    background-image:url("images/logo.jpg");
+    background-repeat:no-repeat;
+    background-size:contain;
+    background-position:center;
+}
+
+/* Right Section */
+
+.nav_right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+/* Language */
+
+.select_language{
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    border:1px solid gray;
+    padding:8px 14px;
+    border-radius:5px;
+
+    color:white;
+}
+
+.select_language select{
+    background:transparent;
+    color:white;
+    border:none;
+    outline:none;
+    cursor:pointer;
+}
+
+.select_language option{
+    color:black;
+}
+
+/* Button */
+
+.nav_button button{
+    background:#E50914;
+    color:white;
+
+    border:none;
+    padding:8px 18px;
+
+    border-radius:5px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.nav_button button:hover{
+    background:#c11119;
+}
+
+/* ================= HERO CONTENT ================= */
+
+.hero_content{
+    background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)), url("images/image1.jpg");
+    position:relative;
+    z-index:10;
+
+    height:calc(100vh - 90px);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+
+    padding:20px;
+}
+
+.hero_content h1{
+    width:700px;
+    font-size:64px;
+    font-weight:900;
+}
+
+.hero_content h3{
+    margin-top:20px;
+    font-size:24px;
+    font-weight:500;
+}
+
+.hero_content p{
+    margin-top:25px;
+    font-size:20px;
+}
+
+/* ================= EMAIL ================= */
+
+.email_box{
+    margin-top:30px;
+
+    display:flex;
+    gap:10px;
+}
+
+.email_box input{
+    width:400px;
+
+    padding:18px;
+
+    background:rgba(0,0,0,.6);
+
+    border:1px solid gray;
+    border-radius:5px;
+
+    color:white;
+    font-size:18px;
+}
+
+.email_box input::placeholder{
+    color:#b3b3b3;
+}
+
+.email_box button{
+    background:#E50914;
+    color:white;
+
+    border:none;
+    border-radius:5px;
+
+    padding:18px 30px;
+
+    font-size:24px;
+    font-weight:bold;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.email_box button:hover{
+    background:#c11119;
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.main-content{
+    margin:60px 0 96px;
+}
+
+/* ================= HEADING ================= */
+
+.content-heading,
+.content-text,
+.FAQs{
+    color:white;
+    margin-left:10rem;
+    margin-bottom:25px;
+}
+
+/* ================= TRENDING MOVIES ================= */
+
+.trending-now{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.trending-movie{
+    margin-bottom: 2rem;
+    width:220px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.trending-movie:hover{
+    transform:scale(1.05);
+}
+
+.movie-img{
+    width:100%;
+    height:320px;
+
+    background-size:cover;
+    background-position:center;
+
+    border-radius:12px;
+}
+
+/* ================= FEATURE BOXES ================= */
+
+.box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.content-box{
+    width:280px;
+    height:260px;
+    background:linear-gradient(135deg,#192247,#210e17);
+    border-radius:18px;
+    padding:25px;
+    margin-bottom: 2rem;
+    color:white;
+    transition:.3s;
+}
+
+.content-box:hover{
+    transform:translateY(-10px);
+}
+
+.content-box h2{
+    font-size:28px;
+    margin-bottom:18px;
+}
+
+.content-box p{
+    color:#b3b3b3;
+    line-height:1.6;
+    font-size:17px;
+}
+
+/* FAQs section */
+
+.FAQs-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    margin-bottom: 2rem;
+}
+
+
+.faq-content{
+    width:80%;
+    min-height:80px;
+    background:#2d2d2d;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 25px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.faq-content:hover{
+    background:#414141;
+}
+.faq-content h2{
+    font-size:1.5rem;
+    font-weight:400;
+}
+.faq-content span{
+    font-size:3rem;
+    font-weight:300;
+}
+
+
+/* footer */
+
+
+.email2{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.email2 p{
+    color: white;
+}
+
+.footer2{
+    margin:3rem 0 25rem 10rem;
+    
+}
+
+.footer2 p{
+    color:#ffffffb3;
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+    width:100%;
+    padding:70px 10%;
+}
+
+/* Email */
+
+.email2{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.email2 p{
+    color:#fff;
+    font-size:18px;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* Questions */
+
+.footer2{
+    margin:60px 0 35px;
+}
+
+.footer2 p{
+    color:#b3b3b3;
+    font-size:16px;
+}
+
+.footer2 a{
+    color:#b3b3b3;
+}
+
+/* Footer Links */
+
+.footer3-list{
+    margin-bottom:40px;
+}
+
+.footer3-list .list{
+    list-style:none;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    gap:18px 40px;
+
+    padding:0;
+    margin:0;
+}
+
+.footer3-list .list li{
+    margin:0;
+}
+
+.footer3-list .list li a{
+    color:#b3b3b3;
+    font-size:14px;
+    text-decoration:underline;
+}
+
+.footer3-list .list li a:hover{
+    color:#fff;
+}
+
+/* Language */
+
+.footer-language{
+    margin-bottom:30px;
+}
+
+.footer-language .select_language{
+    width:130px;
+}
+
+/* Country */
+
+.footer-country p{
+    color:#b3b3b3;
+    font-size:14px;
+}
+
+
+
+
+/* ================= RESPONSIVE ================= */
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:1200px){
+
+    .navbar{
+        padding:0 50px;
+    }
+
+    .hero_content h1{
+        width:90%;
+        font-size:50px;
+    }
+
+    .content-heading,
+    .content-text,
+    .FAQs{
+        margin-left:3rem;
+    }
+
+    .footer3-list .list{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media (max-width:768px){
+
+    .navbar{
+        padding:0 20px;
+    }
+
+    .nav_logo{
+        width:130px;
+    }
+
+    .hero_content h1{
+        font-size:40px;
+    }
+
+    .hero_content h3{
+        font-size:20px;
+    }
+
+    .hero_content p{
+        font-size:16px;
+    }
+
+    .email_box{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .email_box input,
+    .email_box button{
+        width:90%;
+    }
+
+    .content-heading,
+    .content-text,
+    .FAQs{
+        margin-left:20px;
+    }
+
+    .footer{
+        padding:50px 20px;
+    }
+
+    .footer3-list .list{
+        grid-template-columns:1fr;
+        gap:15px;
+    }
+}
